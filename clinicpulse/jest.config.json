@@ -1,0 +1,7 @@
+{
+  "testEnvironment": "node",
+  "transform": { "^.+\\.tsx?$": ["ts-jest", { "tsconfig": { "module": "CommonJS" } }] },
+  "moduleNameMapper": { "^@/(.*)$": "<rootDir>/src/$1" },
+  "testMatch": ["**/tests/**/*.test.ts"],
+  "setupFilesAfterFramework": []
+}
